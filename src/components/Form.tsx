@@ -3,9 +3,17 @@ import React from "react";
 function Form() {
   return (
     <div className="border border-gray-200 dark:border-gray-800 m-10 bg-white dark:bg-gray-800 p-8 rounded-3xl shadow-xl transition-all duration-500 max-w-md w-full mx-4">
-      <form onSubmit={(e) => e.preventDefault()} className="flex flex-col gap-4">
+      <form
+        onSubmit={(e) => e.preventDefault()}
+        className="flex flex-col gap-4"
+      >
         <div>
-          <label htmlFor="name" className="block text-xs font-semibold text-gray-500 dark:text-gray-450 mb-1 uppercase tracking-wider ml-1">Name</label>
+          <label
+            htmlFor="name"
+            className="block text-xs font-semibold text-gray-500 dark:text-gray-450 mb-1 uppercase tracking-wider ml-1"
+          >
+            Name
+          </label>
           <input
             id="name"
             type="text"
@@ -14,9 +22,14 @@ function Form() {
             required
           />
         </div>
-        
+
         <div>
-          <label htmlFor="email" className="block text-xs font-semibold text-gray-500 dark:text-gray-450 mb-1 uppercase tracking-wider ml-1">Email Address</label>
+          <label
+            htmlFor="email"
+            className="block text-xs font-semibold text-gray-500 dark:text-gray-450 mb-1 uppercase tracking-wider ml-1"
+          >
+            Email Address
+          </label>
           <input
             id="email"
             type="email"
@@ -27,7 +40,12 @@ function Form() {
         </div>
 
         <div>
-          <label htmlFor="phone" className="block text-xs font-semibold text-gray-500 dark:text-gray-450 mb-1 uppercase tracking-wider ml-1">Phone Number</label>
+          <label
+            htmlFor="phone"
+            className="block text-xs font-semibold text-gray-500 dark:text-gray-450 mb-1 uppercase tracking-wider ml-1"
+          >
+            Phone Number
+          </label>
           <input
             id="phone"
             type="tel"
@@ -37,7 +55,12 @@ function Form() {
         </div>
 
         <div>
-          <label htmlFor="password" className="block text-xs font-semibold text-gray-500 dark:text-gray-450 mb-1 uppercase tracking-wider ml-1">Password</label>
+          <label
+            htmlFor="password"
+            className="block text-xs font-semibold text-gray-500 dark:text-gray-450 mb-1 uppercase tracking-wider ml-1"
+          >
+            Password
+          </label>
           <input
             id="password"
             type="password"
